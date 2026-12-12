@@ -14,6 +14,8 @@ Full Access uses your Windows account's file and network permissions and can rea
 
 Tool descriptions and results from an external MCP server are supplied by that server. Review permissions before allowing calls, especially calls that can change files, accounts, or external services.
 
-## Release status
+## Release verification
 
-There is no public installer release yet. Current development builds are not an established public support baseline. Public release notes will identify the builds distributed through this repository.
+Get Windows x64 installers from [official GitHub Releases](https://github.com/dapp2549/RelayForge/releases/latest). Before running an installer, [compare its SHA-256](docs/release-verification.md#check-the-installer) with the entry in `SHA256SUMS.txt` from the same release.
+
+For [RelayForge 0.3.0](https://github.com/dapp2549/RelayForge/releases/tag/v0.3.0), the updater verifies an Ed25519 signature on the update manifest. The Windows installer itself has **no Authenticode publisher signature**. Neither the manifest signature nor a matching checksum establishes a verified Windows publisher.

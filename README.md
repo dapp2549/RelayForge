@@ -1,38 +1,39 @@
 # RelayForge
 
-RelayForge is a Windows desktop app that gives connected AI clients access to project tools through the Model Context Protocol (MCP). You choose the workspaces they can use and review their work in the app.
+RelayForge is a Windows desktop app for working with AI agents on local projects. Choose which folders an agent can use, follow its commands, and review file changes in one place.
 
-Use RelayForge to manage Tasks, inspect file changes, run commands, and connect Local or Remote MCP servers. The interface supports English and Thai.
+**[Download for Windows x64](https://github.com/dapp2549/RelayForge/releases/latest)** · [Install and verify](docs/release-verification.md) · [Upgrade from 0.2.2](docs/release-verification.md#upgrade-from-022-to-030)
 
-## Release status
+On the latest stable release page, open **Assets** and download the Windows x64 `.exe` and `SHA256SUMS.txt`. The **Source code** archives contain this repository's documentation, not the app.
 
-RelayForge is in development. Download the latest Windows x64 installer and read its release notes on the [Releases page](https://github.com/dapp2549/RelayForge/releases).
+## Your first project
 
-This repository contains installers and user documentation. The application source is maintained separately in a private repository. Download installers from the official Releases page.
+1. **Choose a folder.** Select **Register Project**, pick your project folder, and review its workspace permissions. Start with **Normal Access**.
+2. **Give the agent a small task.** Check that your AI client has selected the right workspace. Try asking it to find where a setting is defined and explain how it works before making any changes.
+3. **Follow the work.** Open the Task to see the Work Plan and activity. If a question appears beside the workspace, open the Task to answer it. Skipping leaves the question pending.
+4. **Review the result.** Compare changes in **Task Review** using Unified or Split view. For a long-running command, check the process status and latest output in **Background Task** logs. Review the visible log for private information before sharing an export.
 
-## What you can do
+**Normal Access** asks you to confirm actions covered by the normal policy. **Full Access** skips those prompts for otherwise permitted actions. It uses your Windows account's file and network permissions and can reach outside the workspace. Blocked commands and tool rules still apply.
 
-- Register project folders as workspaces and set their access permissions.
-- Keep Task plans and activity, review diffs, and check command results in one place.
-- Give an AI client file, search, Git, and process tools through MCP.
-- Connect other MCP servers and control which workspaces and tools they can access.
-- Answer Agent questions from the Task page, with choices or your own text.
+## Compatibility
 
-## Working with a project
-
-In RelayForge Desktop, choose **Register Project** and select a folder. Review its workspace permissions before connecting an AI client. Confirm that the client has selected the intended workspace before asking it to change files or run commands.
-
-The Task page shows the plan, file changes, activity, and checks. When an Agent needs an answer, a question indicator appears beside the workspace. Open the Task to respond. Skipping a question leaves it pending.
-
-Start with **Normal Access**. It applies confirmation prompts to actions covered by the normal policy. **Full Access** allows otherwise permitted shell commands and actions without those prompts, using your Windows account's file and network permissions, including outside the workspace. Blocked commands and tool rules still apply.
+| Area | [RelayForge 0.3.0](https://github.com/dapp2549/RelayForge/releases/tag/v0.3.0) |
+| --- | --- |
+| Desktop | Windows x64 installer. The release notes do not specify a minimum Windows version. |
+| Other platforms | No native Windows ARM64, macOS, or Linux installer in this release. |
+| Interface | English and Thai. |
+| AI clients | RelayForge provides file, search, Git, and process tools through the Model Context Protocol (MCP). The release notes do not list tested clients or versions. |
 
 ## Documentation
 
+- [Install, verify, or update RelayForge](docs/release-verification.md)
 - [Connect MCP servers](docs/mcp-connections.md)
 - [Data and privacy](docs/data-and-privacy.md)
-- [Install and verify a release](docs/release-verification.md)
 - [Get help or report a bug](SUPPORT.md)
 - [Report a security issue](SECURITY.md)
+- [All releases and release notes](https://github.com/dapp2549/RelayForge/releases)
+
+This repository hosts user documentation and release downloads. The application source is maintained in a separate private repository.
 
 ## Contact
 
